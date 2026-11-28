@@ -1,8 +1,7 @@
 import i18n from 'i18next'
 import LanguageDetector from 'i18next-browser-languagedetector'
-import HttpBackend from 'i18next-http-backend'
 import { initReactI18next } from 'react-i18next'
-import { DEFAULT_LOCALE, resources, SUPPORTED_LOCALES } from '@/shared/lib/i18n/locales'
+import { DEFAULT_LOCALE, NAMESPACES, resources, SUPPORTED_LOCALES } from '@/shared/lib/i18n/locales'
 
 let initialized = false
 let initPromise: Promise<typeof i18n> | null = null
@@ -22,11 +21,11 @@ export function initI18n(lng?: string) {
   }
 
   initPromise = i18n
-    .use(HttpBackend)
     .use(LanguageDetector)
     .use(initReactI18next)
     .init({
       resources,
+      ns: NAMESPACES,
       lng: lng ?? undefined,
       fallbackLng: DEFAULT_LOCALE,
       supportedLngs: SUPPORTED_LOCALES,

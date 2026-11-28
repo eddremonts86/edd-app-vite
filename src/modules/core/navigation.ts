@@ -10,7 +10,7 @@ export const coreNavigation: AppModuleNavigationSection[] = [
     items: [
       {
         id: 'dashboard',
-        titleKey: 'nav.dashboard',
+        titleKey: 'nav:dashboard',
         fallbackTitle: 'Dashboard',
         icon: IconLayoutDashboard,
         to: '/dashboard',
