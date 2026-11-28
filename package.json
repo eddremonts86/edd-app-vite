@@ -97,7 +97,7 @@
   "devDependencies": {
     "@clerk/shared": "^3.48.1",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "1.60.0",
+    "@playwright/test": "1.65.1",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/devtools-vite": "^0.7.2",
